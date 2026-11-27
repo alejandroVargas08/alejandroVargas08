@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="470" viewBox="0 0 780 470">
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity="0.35"/></filter>
+<linearGradient id="tb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3A3C"/><stop offset="1" stop-color="#2C2C2E"/></linearGradient>
+<clipPath id="win"><rect x="20" y="16" width="740" height="424" rx="12"/></clipPath></defs>
+<style>text{font-family:'SF Mono',Menlo,Monaco,Consolas,'Liberation Mono',monospace;font-size:15px;white-space:pre}
+@keyframes show{to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+.cur{animation:blink 1s step-end infinite}
+.a1{opacity:0;animation:show 0s 0.6s forwards}
+.a2{animation:a2k 0.6s steps(6) 0.85s forwards}@keyframes a2k{99%{opacity:1}to{transform:translateX(54.18px);opacity:0}}
+.a3{opacity:0;animation:show 0s 1.65s forwards}
+.a4{opacity:0;animation:show 0s 2.15s forwards}
+.a5{animation:a5k 0.9s steps(14) 2.4s forwards}@keyframes a5k{99%{opacity:1}to{transform:translateX(126.42px);opacity:0}}
+.a6{opacity:0;animation:show 0s 3.5s forwards}
+.a7{opacity:0;animation:show 0s 3.62s forwards}
+.a8{opacity:0;animation:show 0s 3.74s forwards}
+.a9{opacity:0;animation:show 0s 3.86s forwards}
+.a10{opacity:0;animation:show 0s 3.98s forwards}
+.a11{opacity:0;animation:show 0s 4.1s forwards}
+.a12{opacity:0;animation:show 0s 4.22s forwards}
+.a13{opacity:0;animation:show 0s 4.84s forwards}
+.a14{animation:a14k 0.7s steps(11) 5.09s forwards}@keyframes a14k{99%{opacity:1}to{transform:translateX(99.33px);opacity:0}}
+.a15{opacity:0;animation:show 0s 6.09s forwards}
+.a16{opacity:0;animation:show 0s 6.59s forwards}
+.a17{animation:a17k 0.7s steps(12) 6.84s forwards}@keyframes a17k{99%{opacity:1}to{transform:translateX(108.36px);opacity:0}}
+.a18{opacity:0;animation:show 0s 7.74s forwards}
+.a19{opacity:0;animation:show 0s 8.34s forwards}</style>
+<g filter="url(#sh)"><rect x="20" y="16" width="740" height="424" rx="12" fill="#1E1E1E" stroke="#3A3A3C"/></g>
+<g clip-path="url(#win)">
+<rect x="20" y="16" width="740" height="36" fill="url(#tb)"/>
+<line x1="20" y1="52" x2="760" y2="52" stroke="#141414"/>
+<circle cx="40" cy="34" r="6.5" fill="#FF5F57"/><circle cx="62" cy="34" r="6.5" fill="#FEBC2E"/><circle cx="84" cy="34" r="6.5" fill="#28C840"/>
+<text x="390.0" y="39" text-anchor="middle" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#A1A1A6">📁 manuel — zsh — 80×24</text>
+<g class="a1"><text x="38" y="92"><tspan fill="#28C840">manuel@MacBook-Pro</tspan><tspan fill="#5AC8FA"> ~ </tspan><tspan fill="#E5E5E5">% </tspan><tspan fill="#FFFFFF">whoami</tspan></text><rect class="a2" x="245.69" y="77" width="66.17999999999999" height="20" fill="#1E1E1E"/></g>
+<text class="a3" x="38" y="114"><tspan fill="#FFFFFF">Manuel Alejandro Vargas</tspan><tspan fill="#8E8E93"> · </tspan><tspan fill="#00D9FF">Software Developer</tspan><tspan fill="#8E8E93"> · </tspan><tspan fill="#FEBC2E">Colombia</tspan></text>
+<g class="a4"><text x="38" y="136"><tspan fill="#28C840">manuel@MacBook-Pro</tspan><tspan fill="#5AC8FA"> ~ </tspan><tspan fill="#E5E5E5">% </tspan><tspan fill="#FFFFFF">cat stack.json</tspan></text><rect class="a5" x="245.69" y="121" width="138.42" height="20" fill="#1E1E1E"/></g>
+<text class="a6" x="38" y="158"><tspan fill="#D4D4D4">{</tspan></text>
+<text class="a7" x="38" y="180"><tspan fill="#D4D4D4">  </tspan><tspan fill="#9CDCFE">"web"</tspan><tspan fill="#D4D4D4">: </tspan><tspan fill="#D4D4D4">[</tspan><tspan fill="#CE9178">"React"</tspan><tspan fill="#D4D4D4">, </tspan><tspan fill="#CE9178">"TypeScript"</tspan><tspan fill="#D4D4D4">],</tspan></text>
+<text class="a8" x="38" y="202"><tspan fill="#D4D4D4">  </tspan><tspan fill="#9CDCFE">"backend"</tspan><tspan fill="#D4D4D4">: </tspan><tspan fill="#D4D4D4">[</tspan><tspan fill="#CE9178">"NestJS"</tspan><tspan fill="#D4D4D4">, </tspan><tspan fill="#CE9178">"Node.js"</tspan><tspan fill="#D4D4D4">],</tspan></text>
+<text class="a9" x="38" y="224"><tspan fill="#D4D4D4">  </tspan><tspan fill="#9CDCFE">"mobile"</tspan><tspan fill="#D4D4D4">: </tspan><tspan fill="#D4D4D4">[</tspan><tspan fill="#CE9178">"Kotlin"</tspan><tspan fill="#D4D4D4">, </tspan><tspan fill="#CE9178">"Flutter"</tspan><tspan fill="#D4D4D4">, </tspan><tspan fill="#CE9178">"Android"</tspan><tspan fill="#D4D4D4">, </tspan><tspan fill="#CE9178">"iOS"</tspan><tspan fill="#D4D4D4">],</tspan></text>
+<text class="a10" x="38" y="246"><tspan fill="#D4D4D4">  </tspan><tspan fill="#9CDCFE">"desktop"</tspan><tspan fill="#D4D4D4">: </tspan><tspan fill="#D4D4D4">[</tspan><tspan fill="#CE9178">"Avalonia UI"</tspan><tspan fill="#D4D4D4">, </tspan><tspan fill="#CE9178">"C#"</tspan><tspan fill="#D4D4D4">, </tspan><tspan fill="#CE9178">".NET"</tspan><tspan fill="#D4D4D4">],</tspan></text>
+<text class="a11" x="38" y="268"><tspan fill="#D4D4D4">  </tspan><tspan fill="#9CDCFE">"ia"</tspan><tspan fill="#D4D4D4">: </tspan><tspan fill="#D4D4D4">[</tspan><tspan fill="#CE9178">"Ollama"</tspan><tspan fill="#D4D4D4">, </tspan><tspan fill="#CE9178">"LLMs locales"</tspan><tspan fill="#D4D4D4">]</tspan></text>
+<text class="a12" x="38" y="290"><tspan fill="#D4D4D4">}</tspan></text>
+<g class="a13"><text x="38" y="312"><tspan fill="#28C840">manuel@MacBook-Pro</tspan><tspan fill="#5AC8FA"> ~ </tspan><tspan fill="#E5E5E5">% </tspan><tspan fill="#FFFFFF">ollama list</tspan></text><rect class="a14" x="245.69" y="297" width="111.33" height="20" fill="#1E1E1E"/></g>
+<text class="a15" x="38" y="334"><tspan fill="#28C840">✔ </tspan><tspan fill="#E5E5E5">Modelos locales listos para usar</tspan></text>
+<g class="a16"><text x="38" y="356"><tspan fill="#28C840">manuel@MacBook-Pro</tspan><tspan fill="#5AC8FA"> ~ </tspan><tspan fill="#E5E5E5">% </tspan><tspan fill="#FFFFFF">echo $MISION</tspan></text><rect class="a17" x="245.69" y="341" width="120.35999999999999" height="20" fill="#1E1E1E"/></g>
+<text class="a18" x="38" y="378"><tspan fill="#FFFFFF">Construir productos completos de punta a punta</tspan><tspan fill="#FEBC2E"> ⚡</tspan></text>
+<g class="a19"><text x="38" y="400"><tspan fill="#28C840">manuel@MacBook-Pro</tspan><tspan fill="#5AC8FA"> ~ </tspan><tspan fill="#E5E5E5">% </tspan></text><rect class="cur" x="245.69" y="386" width="9" height="18" fill="#E5E5E5"/></g>
+</g></svg>
