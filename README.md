@@ -15,46 +15,13 @@
   <a href="https://www.instagram.com/alejandr0_vargas"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
 
----
-
-<h2 align="center">💻 manuel@dev:~</h2>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2200&pause=700&color=00FF9C&background=0D1117FF&center=false&vCenter=false&multiline=true&width=720&height=210&lines=%24+whoami;%3E+Manuel+Alejandro+Vargas+%C2%B7+Software+Developer+%F0%9F%87%A8%F0%9F%87%B4;%24+cat+stack.txt;%3E+React+%C2%B7+NestJS+%C2%B7+Kotlin+%C2%B7+Flutter+%C2%B7+Avalonia+%C2%B7+C%23;%24+ollama+list;%3E+Modelos+locales+listos+%F0%9F%A4%96;%24+echo+%24MISION;%3E+Construir+productos+completos+de+punta+a+punta+%F0%9F%9A%80" alt="Terminal"/>
+  <img src="./assets/terminal.svg" width="100%" alt="Terminal"/>
 </p>
 
----
-
-<h2 align="center">🧠 Mi ecosistema</h2>
-
-```mermaid
-mindmap
-  root((Manuel))
-    🌐 Web
-      React
-      TypeScript
-      Lucide
-    ⚙️ Backend
-      NestJS
-      Node.js
-      Express
-    📱 Mobile
-      Android
-      iOS
-      Kotlin
-      Flutter
-    🖥️ Desktop
-      Avalonia UI
-      C#
-      .NET
-    🤖 IA Local
-      Ollama
-      LLMs locales
-    🗄️ Datos
-      PostgreSQL
-      MongoDB
-      MySQL
-```
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Stack"/>
+</p>
 
 ---
 
