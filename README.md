@@ -110,62 +110,29 @@
 
 <h2 align="center">Proyectos destacados</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🌾 AgroSoft Backend</h3>
-<p>Plataforma backend para investigación agrícola con arquitectura modular e integración IoT.</p>
-<p>
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/IoT-0D1117?style=flat-square&logo=espressif&logoColor=00D9FF"/>
-</p>
-<a href="https://github.com/alejandroVargas08/Agrosoft_Backend_Investigacion"><img src="https://img.shields.io/badge/Ver_repositorio-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/></a>
-</td>
-<td width="50%" valign="top">
-<h3>📱 ContaTibiti</h3>
-<p>Aplicación multiplataforma para la gestión financiera de fincas.</p>
-<p>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-</p>
-<a href="https://github.com/alejandroVargas08/ContaTibiti"><img src="https://img.shields.io/badge/Ver_repositorio-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>⚡ Proyecto Antigravity</h3>
-<p>Aplicación móvil académica construida con Flutter y Dart.</p>
-<p>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-</p>
-<a href="https://github.com/alejandroVargas08/Proyecto_Antigravity"><img src="https://img.shields.io/badge/Ver_repositorio-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/></a>
-</td>
-<td width="50%" valign="top">
-<h3>🎮 Pokedex App</h3>
-<p>Aplicación web que consume una API REST para explorar los primeros 100 Pokémon.</p>
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-</p>
-<a href="https://github.com/alejandroVargas08/Pokedex_Trabajo"><img src="https://img.shields.io/badge/Ver_repositorio-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/></a>
-</td>
-</tr>
-</table>
-
-<br/>
-
-<h2 align="center">Contacto</h2>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/manuel-vargas-noriega"><img src="https://img.shields.io/badge/Conectemos_en_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://wa.me/573183682952"><img src="https://img.shields.io/badge/Escríbeme_por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-  <a href="mailto:manuelalejandro.vargas08@gmail.com"><img src="https://img.shields.io/badge/Envíame_un_correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/alejandroVargas08/Agrosoft_Backend_Investigacion"><img src="./assets/project-agrosoft.svg" width="49%" alt="AgroSoft Backend"/></a>
+  <a href="https://github.com/alejandroVargas08/ContaTibiti"><img src="./assets/project-contatibiti.svg" width="49%" alt="ContaTibiti"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/alejandroVargas08/Proyecto_Antigravity"><img src="./assets/project-antigravity.svg" width="49%" alt="Proyecto Antigravity"/></a>
+  <a href="https://github.com/alejandroVargas08/Pokedex_Trabajo"><img src="./assets/project-pokedex.svg" width="49%" alt="Pokedex App"/></a>
 </p>
 
 <br/>
 
 <p align="center">
-  <sub>Hecho con ☕ y código desde Colombia 🇨🇴</sub>
+  <img src="./assets/contact.svg" width="100%" alt="Contacto"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/manuel-vargas-noriega"><img src="./assets/btn-linkedin.svg" width="32%" alt="LinkedIn"/></a>
+  <a href="https://wa.me/573183682952"><img src="./assets/btn-whatsapp.svg" width="32%" alt="WhatsApp"/></a>
+  <a href="mailto:manuelalejandro.vargas08@gmail.com"><img src="./assets/btn-email.svg" width="32%" alt="Correo"/></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Footer"/>
 </p>
