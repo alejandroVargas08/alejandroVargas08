@@ -128,6 +128,10 @@
   <a href="https://wa.me/573183682952"><img src="./assets/btn-whatsapp%20(1).svg" width="32%" alt="WhatsApp"/></a>
   <a href="mailto:manuelvargasnoriega@gmail.com"><img src="./assets/btn-email%20(1).svg" width="32%" alt="Correo"/></a>
 </p>
+<p align="center">
+  <a href="https://candidato.co.computrabajo.com/candidate/home"><img src="./assets/btn-computrabajo.svg" width="32%" alt="Computrabajo"/></a>
+  <a href="https://profile.indeed.com/?hl=es_CO&co=CO"><img src="./assets/btn-indeed.svg" width="32%" alt="Indeed"/></a>
+</p>
 
 <br/>
 
