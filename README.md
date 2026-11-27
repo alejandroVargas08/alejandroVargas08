@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00D9FF,100:7F52FF&height=260&section=header&text=Manuel%20Alejandro%20Vargas&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20Web%20%C2%B7%20Mobile%20%C2%B7%20Desktop%20%C2%B7%20Backend&descSize=17&descAlignY=56" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00D9FF,100:7F52FF&height=260&section=header&text=Manuel%20Alejandro%20Vargas&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20Web%20%C2%B7%20Mobile%20%C2%B7%20Desktop%20%C2%B7%20Backend%20%C2%B7%20IA&descSize=17&descAlignY=56" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;APIs+escalables+con+NestJS;Apps+m%C3%B3viles+para+Android+e+iOS;Apps+de+escritorio+con+Avalonia+UI+y+C%23;Tecn%C3%B3logo+ADSO+%C2%B7+SENA" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;APIs+escalables+con+NestJS;Apps+m%C3%B3viles+para+Android+e+iOS;Apps+de+escritorio+con+Avalonia+UI+y+C%23;IA+local+con+Ollama;Tecn%C3%B3logo+ADSO+%C2%B7+SENA" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -19,32 +19,37 @@
 
 <p align="center">
   Desarrollador de software colombiano 🇨🇴 enfocado en construir productos completos:<br/>
-  desde APIs robustas hasta aplicaciones web, móviles y de escritorio listas para producción.
+  desde APIs robustas hasta aplicaciones web, móviles y de escritorio, potenciadas con IA local.
 </p>
 
 <br/>
 
 <table align="center">
 <tr>
-<td align="center" width="25%">
+<td align="center" width="20%">
 <h3>🌐</h3>
 <b>Web</b><br/><br/>
 <sub>Interfaces modernas, rápidas y accesibles con React y TypeScript</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="20%">
 <h3>⚙️</h3>
 <b>Backend</b><br/><br/>
 <sub>APIs REST modulares y escalables con NestJS y Node.js</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="20%">
 <h3>📱</h3>
 <b>Mobile</b><br/><br/>
 <sub>Apps para Android e iOS con Kotlin y Flutter</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="20%">
 <h3>🖥️</h3>
 <b>Desktop</b><br/><br/>
 <sub>Apps multiplataforma con Avalonia UI, C# y .NET</sub>
+</td>
+<td align="center" width="20%">
+<h3>🤖</h3>
+<b>IA Local</b><br/><br/>
+<sub>Modelos de lenguaje ejecutados en local con Ollama, privados y sin depender de la nube</sub>
 </td>
 </tr>
 </table>
@@ -106,13 +111,30 @@
 </td>
 </tr>
 <tr>
+<td align="right"><b>IA Local</b></td>
+<td>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLMs_Locales-0D1117?style=for-the-badge&logo=ollama&logoColor=00D9FF"/>
+</td>
+</tr>
+<tr>
+<td align="right"><b>IDEs</b></td>
+<td>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Rider-000000?style=for-the-badge&logo=rider&logoColor=white"/>
+<img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
+<img src="https://img.shields.io/badge/DataGrip-000000?style=for-the-badge&logo=datagrip&logoColor=white"/>
+</td>
+</tr>
+<tr>
 <td align="right"><b>Herramientas</b></td>
 <td>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 <img src="https://img.shields.io/badge/Bruno-F4AA41?style=for-the-badge&logo=bruno&logoColor=black"/>
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+<img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white"/>
 </td>
 </tr>
 </table>
@@ -155,42 +177,9 @@
 
 ---
 
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%"/>
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=alejandroVargas08&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=7F52FF&fire=FF6B6B&currStreakLabel=00D9FF" width="70%"/>
-</p>
-
----
-
-<h2 align="center">🐍 Contribuciones</h2>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alejandroVargas08/alejandroVargas08/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alejandroVargas08/alejandroVargas08/output/github-contribution-grid-snake.svg"/>
-    <img alt="github-snake" src="https://raw.githubusercontent.com/alejandroVargas08/alejandroVargas08/output/github-contribution-grid-snake.svg"/>
-  </picture>
-</p>
-
----
-
 <p align="center">
   <a href="https://www.linkedin.com/in/manuel-vargas-noriega"><img src="https://img.shields.io/badge/Conectemos_en_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://wa.me/573183682952"><img src="https://img.shields.io/badge/Escríbeme_por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=alejandroVargas08&label=Visitas&color=00D9FF&style=flat-square"/>
 </p>
 
 <p align="center">
