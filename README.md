@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/manuel-vargas-noriega"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:manuelalejandro.vargas08@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:manuelvargasnoriega@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://wa.me/573183682952"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
   <a href="https://www.instagram.com/alejandr0_vargas"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
@@ -23,8 +23,6 @@
   <img src="./assets/stack.svg" width="100%" alt="Stack"/>
 </p>
 
-<p align="center"><sub>Haz clic en cada área para explorarla</sub></p>
-
 <details open>
 <summary><b>🌐 Web</b></summary>
 <br/>
@@ -38,7 +36,7 @@
 </p>
 </details>
 
-<details>
+<details open>
 <summary><b>⚙️ Backend</b></summary>
 <br/>
 <p align="center">
@@ -49,7 +47,7 @@
 </p>
 </details>
 
-<details>
+<details open>
 <summary><b>📱 Mobile</b></summary>
 <br/>
 <p align="center">
@@ -63,7 +61,7 @@
 </p>
 </details>
 
-<details>
+<details open>
 <summary><b>🖥️ Desktop</b></summary>
 <br/>
 <p align="center">
@@ -74,7 +72,7 @@
 </p>
 </details>
 
-<details>
+<details open>
 <summary><b>🤖 IA Local</b></summary>
 <br/>
 <p align="center">
@@ -83,7 +81,7 @@
 </p>
 </details>
 
-<details>
+<details open>
 <summary><b>🗄️ Bases de datos</b></summary>
 <br/>
 <p align="center">
@@ -94,7 +92,7 @@
 </p>
 </details>
 
-<details>
+<details open>
 <summary><b>🧰 Herramientas</b></summary>
 <br/>
 <p align="center">
@@ -127,8 +125,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/manuel-vargas-noriega"><img src="./assets/btn-linkedin.svg" width="32%" alt="LinkedIn"/></a>
-  <a href="https://wa.me/573183682952"><img src="./assets/btn-whatsapp.svg" width="32%" alt="WhatsApp"/></a>
-  <a href="mailto:manuelalejandro.vargas08@gmail.com"><img src="./assets/btn-email.svg" width="32%" alt="Correo"/></a>
+  <a href="https://wa.me/573183682952"><img src="./assets/btn-whatsapp%20(1).svg" width="32%" alt="WhatsApp"/></a>
+  <a href="mailto:manuelvargasnoriega@gmail.com"><img src="./assets/btn-email%20(1).svg" width="32%" alt="Correo"/></a>
 </p>
 
 <br/>
