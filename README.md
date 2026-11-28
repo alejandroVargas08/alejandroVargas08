@@ -109,7 +109,7 @@
 <h2 align="center">Proyectos destacados</h2>
 
 <p align="center">
-  <a href="https://github.com/stars/alejandroVargas08/lists/agrosoft"><img src="./assets/project-agrosoft.svg" width="49%" alt="AgroSoft"/></a>
+  <a href="https://github.com/stars/alejandroVargas08/lists/agrosoft"><img src="./assets/project-agrosoft%20(1).svg" width="49%" alt="AgroSoft"/></a>
   <a href="https://github.com/alejandroVargas08/ContaTibiti"><img src="./assets/project-contatibiti.svg" width="49%" alt="ContaTibiti"/></a>
 </p>
 <p align="center">
